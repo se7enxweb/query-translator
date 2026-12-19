@@ -73,7 +73,7 @@ jobs:
               run: vendor/bin/phpunit -c phpunit.xml --colors=always --coverage-clover=coverage.xml
 
             - name: Upload coverage to Codecov
-              if: ${{ matrix.upload_coverage }}
+              if: ${{ matrix.upload_coverage && github.repository_owner == 'netgen' }}
               uses: codecov/codecov-action@v4
               with:
                   files: ./coverage.xml
