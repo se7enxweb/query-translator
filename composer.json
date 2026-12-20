@@ -1,6 +1,6 @@
 {
-    "name": "netgen/query-translator",
-    "description": "Query Translator is a search query translator with AST representation",
+    "name": "se7enxweb/query-translator",
+    "description": "Query Translator is a search query translator with AST representation (7x fork, replaces netgen/query-translator)",
     "keywords": [
         "search",
         "query",
@@ -25,6 +25,9 @@
     "require": {
         "php": "^7.0||^8.0"
     },
+    "replace": {
+        "netgen/query-translator": "self.version"
+    },
     "require-dev": {
         "phpunit/phpunit": "<10",
         "symfony/phpunit-bridge": "*",
@@ -47,7 +50,8 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "1.0.x-dev"
+            "dev-master": "1.0.x-dev",
+            "dev-1.1": "1.1.x-dev"
         }
     }
 }
